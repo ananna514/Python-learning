@@ -1,6 +1,6 @@
 sentence= input("enter sentence")
 size= len(sentence)
-print("length" , size)
+print("length", size)
 print("first character:" , sentence[0])
 print("last character:", sentence[-1])
 print("number of spaces:" , sentence.count(" "))
@@ -14,7 +14,7 @@ print(a.capitalize())
 
 
 a= input("enter sentence:")
-b= a.replace("Python" , "Programming")
+b= a.replace("Python", "Programming")
 
 print(b)
 
